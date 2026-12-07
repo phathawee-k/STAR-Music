@@ -1,0 +1,6 @@
+{
+  "name": "STAR Music",
+  "description": "High-fidelity underground music streaming platform for artist discovery, lossless audio playback, playlists, and curated release moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
